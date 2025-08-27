@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Demo & Sons' presents "ප්‍රාර්ථනා"</title>
+  <meta name="description" content="Demo & Sons' presents ප්‍රාර්ථනා - Dreamy nostalgic open mic sessions" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Playfair+Display:wght@600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@3.4.1/dist/tailwind.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/theme.css">
+</head>
+<body class="min-h-screen flex flex-col">
+  <!-- Shared Navbar injected -->
+  <div data-include="navbar"></div>
+
+  <!-- Hero -->
+  <main class="flex-1">
+    <section class="hero">
+      <div class="hero-bg"></div>
+      <div id="heroParticles" class="absolute inset-0 opacity-40 pointer-events-none"></div>
+      <div class="hero-inner container">
+        <h1 class="font-[Playfair Display] gradient-text drop-shadow-[0_0_20px_rgba(200,168,130,0.25)]">Demo & Sons' presents <span class="whitespace-nowrap">"ප්‍රාර්ථනා"</span></h1>
+        <p class="mt-6 text-base sm:text-lg text-gray-300 leading-relaxed mx-auto max-w-2xl">A dreamy, nostalgic open mic journey through mellow beginnings, shared voices, and an electrifying finale. Immerse in lyrics, memories, and magic.</p>
+        <div class="btn-group">
+          <a href="lyrics.html" class="primary-btn gold-shimmer">Open Lyrics Library</a>
+        </div>
+        <div class="mt-14">
+          <h2 class="text-xs tracking-widest text-gray-400 uppercase font-semibold">Countdown To Event</h2>
+          <div id="countdown" class="mt-5 flex justify-center gap-6 text-center flex-wrap"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="text-center mb-12">
+          <h2 class="h2 gradient-text font-[Playfair Display] font-bold mb-4">Event Sessions</h2>
+          <p class="text-lg text-gray-300 max-w-3xl mx-auto leading-relaxed">Three evolving phases guiding emotion, participation, and energy through a magical musical journey.</p>
+        </div>
+        <div class="sessions-grid">
+          <div class="session-card">
+            <div class="session-icon">
+              <i class="ti ti-heart text-4xl text-gold-primary"></i>
+            </div>
+            <h3 class="session-title">Slow Songs</h3>
+            <p class="session-description">Ease into the night with mellow, heart-stirring melodies and sing-along favorites bathed in soft neon ambiance.</p>
+            <div class="session-badge">
+              <span class="badge badge-slow">
+                <i class="ti ti-moon-stars"></i>
+                Mellow Vibes
+              </span>
+            </div>
+          </div>
+          <div class="session-card">
+            <div class="session-icon">
+              <i class="ti ti-bolt text-4xl text-gold-primary"></i>
+            </div>
+            <h3 class="session-title">Fast Beat</h3>
+            <p class="session-description">Close with energy. High-tempo crowd favorites, vibrant animations, and a glowing finale that lifts the roof.</p>
+            <div class="session-badge">
+              <span class="badge badge-fast">
+                <i class="ti ti-zap"></i>
+                High Energy
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Footer injected -->
+  <div data-include="footer"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/fuse.js@7.0.0"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/include.js"></script>
+  <script src="js/fireflies.js"></script>
+  <script src="js/index.js"></script>
+</body>
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Lyrics • ප්‍රාර්ථනා</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Playfair+Display:wght@600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@3.4.1/dist/tailwind.min.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/theme.css"/>
+  
+  <!-- Google Custom Search -->
+  <script async src="https://cse.google.com/cse.js?cx=70f96669a193f4392"></script>
+</head>
+<body class="min-h-screen flex flex-col">
+  <div data-include="navbar"></div>
+  
+  <main class="flex-1 pt-44 pb-28">
+    <div class="container max-w-6xl mx-auto px-6">
+      
+      <!-- Header Section -->
+      <div class="text-center mb-16">
+        <h1 class="font-[Playfair Display] gradient-text text-5xl sm:text-6xl font-bold tracking-tight mb-8">Lyrics Library</h1>
+        <p class="max-w-2xl mx-auto text-base text-gray-400 leading-relaxed">Browse every song in tonight's journey. Filter quickly or browse by session.</p>
+      </div>
+      
+      <!-- Controls Section -->
+      <div class="mb-12">
+        <!-- Tab Buttons Row -->
+        <div class="flex flex-wrap justify-center gap-4 mb-8" id="sessionTabs">
+          <button class="tab-btn active" data-session="all">All Songs</button>
+          <button class="tab-btn" data-session="slow">Slow Songs</button>
+          <button class="tab-btn" data-session="fast">Fast Songs</button>
+        </div>
+        
+        <!-- Search Bar Row -->
+        <div class="flex justify-center">
+          <div class="relative w-full max-w-md">
+            <input id="lyricsFilter" placeholder="Search titles, lyrics, or artists..." class="search-input pr-12 w-full"/>
+            <div class="absolute right-4 top-1/2 transform -translate-y-1/2 text-gray-400 pointer-events-none">
+              <i class="ti ti-search text-lg"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Songs List -->
+      <div id="allLyrics" class="lyrics-list max-w-4xl mx-auto"></div>
+
+      <!-- Google Search Section for Open Mic -->
+      <section class="mt-20 pt-16 border-t border-white/10">
+        <div class="text-center mb-8">
+          <h2 class="text-2xl font-[Playfair Display] gradient-text font-bold mb-4">
+            <i class="ti ti-world-search mr-2"></i>Universal Lyrics Search
+          </h2>
+          <p class="text-gray-400 max-w-2xl mx-auto">
+            Can't find a song in tonight's setlist? Search the web for any song lyrics for open mic requests.
+          </p>
+        </div>
+        
+        <div class="max-w-4xl mx-auto">
+          <div class="bg-white/5 border border-white/10 rounded-2xl p-6 backdrop-blur-sm">
+            <div class="rounded-lg overflow-hidden border border-white/10 p-4 bg-black/30">
+              <div class="gcse-search" data-queryParameterName="search" data-enableHistory="false" data-autoCompleteMaxCompletions="5">Loading search...</div>
+            </div>
+            <p class="text-xs mt-4 text-gray-500 text-center">
+              Powered by Google Custom Search. Search engine configured for lyrics websites.
+            </p>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+  
+  <div data-include="footer"></div>
+  
+  <script src="https://cdn.jsdelivr.net/npm/fuse.js@7.0.0"></script>
+  <script src="js/config.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/include.js"></script>
+  <script src="js/fireflies.js"></script>
+  <script src="data/lyrics.js"></script>
+  <script src="js/lyrics-page.js"></script>
+</body>
+</html>
